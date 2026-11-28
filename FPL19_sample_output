@@ -1,0 +1,39 @@
+Input - 01
+
+5
+10 20 30 40 50
+
+
+Output - 01
+
+Maximum: 50
+Minimum: 10
+Mean: 30.00
+Elements at odd indices: [20 40]
+Array after adding 5: [15 25 35 45 55]
+
+Input - 02
+
+6
+-10 0 5 -5 20 10
+
+Output - 02
+
+Maximum: 20
+Minimum: -10
+Mean: 3.33
+Elements at odd indices: [ 0 -5 10]
+Array after adding 5: [-5  5 10  0 25 15]
+
+Input - 03
+
+4
+2 4 6 8
+
+Output - 04
+
+Maximum: 8
+Minimum: 2
+Mean: 5.00
+Elements at odd indices: [4 8]
+Array after adding 5: [ 7  9 11 13]
