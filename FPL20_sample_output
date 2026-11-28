@@ -1,0 +1,43 @@
+Input - 01
+
+4
+Rahul 85 90
+Aman 55 80
+Priya 75 85
+Karan 90 70
+
+Output - 02
+
+ Name  Marks  Attendance
+Rahul     85        90.0
+Priya     75        85.0
+Total Eligible Students: 2
+
+Input - 02
+
+3
+Aman 50 80
+Rahul 55 60
+Priya 40 90
+
+Output - 02
+
+No Eligible Students
+Total Eligible Students: 0
+
+Input - 03 
+
+4
+Rahul 80 90
+Aman 80 85
+Priya 90 95
+Karan 80 95
+
+Output - 04
+
+ Name  Marks  Attendance
+Priya     90        95.0
+ Aman     80        85.0
+Karan     80        95.0
+Rahul     80        90.0
+Total Eligible Students: 4
